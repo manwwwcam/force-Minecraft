@@ -1,1 +1,38 @@
-* {background-color: gray;}
+* {background-color: rgb(196, 196, 196);}
+
+.titel{font-size:2rem; background-color: black; color: green;}
+
+.titel2{background-color: black; color: rgb(162, 22, 22); font-family: serif; font-size: 2rem; }
+
+
+
+.titel3 {
+  font-family: "Iceberg", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.titel4 {
+  font-family: "Bungee Shade", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background-color: black; color: green;
+  font-size: 4rem;
+}
+ 
+h1{font-size: 4rem; 
+font-weight:600;}
+
+h2{font-size:2.5rem;}
+
+h3{font-size:2rem;}
+
+h4{font-size:1rem;}
+
+h5{font-size:o.5;}
+
+a {font-size:1.5rem;
+ background-color: #332714;
+ color: #5c6c40;
+ text-decoration: none;
+ padding: 10px; } 
